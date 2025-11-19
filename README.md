@@ -1,2 +1,2 @@
-Basic usage of a live365 streaming endpoint that I found while poking around in the networking tab w/ developer tools. To find, go to listen tab on website->inspect->network->look for recurring requests that happen every few seconds->click on request->look for "stream_urls" and copy value
+Basic usage of a live365 streaming endpoint that I found while poking around in the networking tab w/ developer tools. To find, go to listen tab on website->inspect->network->look for recurring requests that happen every few seconds->click on request->look for "stream_urls" and copy value<br>
 Example can be modified, this just streams bytes in from the url into a file and has a separate thread that listens for user input to stop the program.
